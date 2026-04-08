@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>간단한 프론트엔드</title>
+    <style>
+        /* CSS: 스타일링 */
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h1 id="title">안녕하세요!</h1>
+    <button onclick="changeText()">클릭하세요</button>
+
+    <script>
+        // JavaScript: 동작
+        function changeText() {
+            document.getElementById('title').innerText = '프론트엔드 입문!';
+        }
+    </script>
+
+</body>
+</html>
